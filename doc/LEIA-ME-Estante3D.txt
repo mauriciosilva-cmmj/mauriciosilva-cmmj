@@ -1,0 +1,55 @@
+ESTANTE 3D - launcher em 3D para o TrimUI Smart Pro (CrossMix OS)
+Versao 0.1.0 - 03/12/2026
+
+AVISO: compilada e verificada no PC, mas AINDA NAO TESTADA no console. Ela nao
+altera o sistema nem o MainUI: e um app comum em Apps/Estante3D. Se algo der
+errado, basta sair (Y > Sair da Estante) ou apagar a pasta.
+
+O QUE E
+Cada console vira uma prateleira de nogueira laqueada com fita de LED. As
+caixas ficam de lombada para fora; a escolhida sai da estante e vira de frente,
+e a anterior volta para o lugar. Tem reflexo real no tampo laqueado, sombras,
+feixes de luz com poeira, bokeh, brasas e faiscas nas acoes, tudo com som.
+
+CONTROLES
+  Esquerda/direita  passa os jogos (segure para acelerar)
+  Cima/baixo        troca de prateleira (console)
+  L / R             pula 10 jogos
+  SELECT            pula para a proxima letra
+  A                 joga (ou abre o app)
+  X                 favorito (aparece na prateleira Favoritos)
+  Y / START / MENU  menu
+  B                 volta / cancela
+
+PRATELEIRAS
+  Recentes (ultimos 30 jogos abertos pela Estante), Favoritos, uma prateleira
+  por emulador de Emus/ que tenha jogos em Roms/, e Aplicativos (Apps/).
+  As capas vem de Roms/<console>/Imgs/<nome do jogo>.png (o mesmo lugar que o
+  CrossMix usa). Jogo sem capa ganha uma capa gerada com o nome.
+
+MENU (Y)
+  Prateleiras: pula para qualquer console.
+  Visual e som: qualidade grafica (Baixa/Media/Alta), particulas, reflexos,
+    cor da iluminacao (cor do console, ambar, ciano, magenta), volume.
+  Biblioteca e controles: mostrar consoles sem jogos, atualizar a biblioteca,
+    trocar A e B (se o A e o B estiverem invertidos no seu console).
+  Sistema: IP da rede, System Tools, Configuracoes do TrimUI (volta ao menu do
+    sistema, onde ficam Wi-Fi, tela, som e tema), Reiniciar, Desligar, Sair.
+
+COMO FUNCIONA O JOGAR
+  A Estante fecha para liberar a memoria, o launch.sh abre o emulador do
+  CrossMix (Emus/<console>/launch.sh) com o jogo e, quando o jogo termina, a
+  Estante abre de novo no mesmo lugar.
+
+SE ALGO DER ERRADO
+  - estante3d.log (nesta pasta) registra a placa de video, quantos jogos foram
+    lidos e os quadros por segundo. Mande esse arquivo se precisar de ajuda.
+  - Lento? Menu > Qualidade grafica > Baixa (desliga reflexos e feixes).
+  - Sem modo 3D: a Estante mostra o motivo e volta ao menu do sistema.
+
+ARQUIVOS DESTA PASTA
+  estante.cfg (preferencias), favoritos.txt, recentes.txt, estado.cfg (ultima
+  posicao), historico.log (o que foi aberto). O instalador preserva todos.
+
+Fonte: Droid Sans (Apache License 2.0). Bibliotecas: SDL2, SDL2_ttf,
+SDL2_image (zlib). Codigo-fonte em Documents\Trimui\Estante3D no PC.
